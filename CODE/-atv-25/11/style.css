@@ -1,0 +1,18 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+header {
+    background: rgb(54, 54, 110);
+    display: flex;
+    padding: 12px;
+    justify-content: center;
+    height: 100px;
+    align-items: center;
+
+}
+header a {
+    color: white;
+    text-decoration: none;
+}

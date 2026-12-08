@@ -118,7 +118,7 @@ if (aluno1>=medi && freqA1>=frq) {
 console.log("AV 009 - ", "Aluno 1 Aprovado",
 )}
 
-else if (aluno1<=medi && freqA1<=frq){
+else if(aluno1<=medi && freqA1<=frq) {
 console.log("AV 009 - ", "Aluno 1 Reprovado",
 )
 }
@@ -126,16 +126,17 @@ console.log("AV 009 - ", "Aluno 1 Reprovado",
 /** ATIVIDADE 010 */
 
 const emailCadastrado = "admin@sistema.com";
-const senhaCadastrada = "13456";
+const senhaCadastrada = "123456";
+let contaAtiva = false;
 
 let emaill = "admin@sistema.com";
 let senha = "123456";
 
-  if (emaill==emailCadastrado && senha==senhaCadastrada) {
+  if (emaill===emailCadastrado && senha===senhaCadastrada && contaAtiva) {
     console.log("AV 010 - ", "Bem Vindo! a sua conta");
   }
 
-  else{
+  else {
     console.log("AV 010 - ", 'Email ou senha está errado')
   }
 
@@ -259,6 +260,6 @@ let pedidoPodeFinalizar =
   pagamentoAutorizado &&
   saldoSuficiente;
 
-console.log( "AV 014 - ", {
+console.log( "AV 015 - ", {
   subtotal, valorDesconto, subtotalComDesconto, freteGratis, freteCobrado, totalSemFrete, totalComFrete, pedidoPodeFinalizar
 });

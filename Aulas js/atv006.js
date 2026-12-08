@@ -152,10 +152,12 @@ let premium1 = 1
 let premium2 = 0
 let premium3 = 1
 
+let area1 = true
+
 let desc = 200
 let pro = 1
 
-if (compra2>=desc && premium1===pro) 
+if (compra1>=desc && premium1===pro && area1===true) 
 {console.log("AV 011 - ","Desconto aprovado");
 }
   else{

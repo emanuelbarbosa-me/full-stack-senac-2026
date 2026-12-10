@@ -176,7 +176,7 @@ let podeVisualizar = sessaoValida && (perfil === "admin" || perfil === "editor" 
 let podeEditar = sessaoValida && (perfil === "admin" || perfil === "editor");
 let podeExcluir = sessaoValida && (perfil === "admin");
 
-console.log("AV 012 - ", perfil, autenticado, bloqueado, podeVisualizar, podeEditar, podeExcluir );
+console.log("AV 012 - ", perfil, podeVisualizar, podeEditar, podeExcluir );
 
 
 /** ATIVIDADE 013 */

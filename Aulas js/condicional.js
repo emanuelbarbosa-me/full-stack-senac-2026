@@ -285,20 +285,20 @@ let precoBase = 0;
 let precoPorKm = 0;
 
 switch (categoria.trim().toLowerCase()) {
-  case "economico":
+  case "ARV - 014 economico":
     precoBase = 5;
     precoPorKm = 1.80;
     break;
-  case "conforto":
+  case "ARV - 014 conforto":
     precoBase = 7;
     precoPorKm = 2.40;
     break;
-  case "premium":
+  case "ARV - 014 premium":
     precoBase = 10;
     precoPorKm = 3.50;
     break;
   default:
-    throw new Error(`Categoria desconhecida: "${categoria}".`);
+    throw new Error(`ARV - 014 Categoria desconhecida: "${categoria}".`);
 }
 
 let valorCorrida = precoBase + (distanciaKm * precoPorKm);
@@ -312,7 +312,7 @@ if (valorCorrida < 12) {
   valorCorrida = 12;
 }
 
-console.log(`Total da corrida: R$ ${valorCorrida.toFixed(2)}`);
+console.log(`ARV - 01 Total da corrida: R$ ${valorCorrida.toFixed(2)}`);
 
 
 /** ATIVIDADE 015*/
@@ -330,21 +330,21 @@ if (idade < 0 || idade > 130) {
 let precoBase2 = 0;
 
 switch (diaa) {
-  case "segunda":
-  case "terca":
-  case "quinta":
+  case "ARV - 015 segunda":
+  case "ARV - 015 terca":
+  case "ARV - 015 quinta":
     precoBase2 = 30;
     break;
-  case "quarta":
+  case "ARV - 015 quarta":
     precoBase2 = 20;
     break;
-  case "sexta":
-  case "sabado":
-  case "domingo":
+  case "ARV - 015 sexta":
+  case "ARV - 015 sabado":
+  case "ARV - 015 domingo":
     precoBase2 = 36;
     break;
   default:
-    throw new Error("Dia inválido.");
+    throw new Error("ARV - 01 Dia inválido.");
 }
 
 let totall = 0;
@@ -367,5 +367,4 @@ if (sessao3D) {
 }
 
 console.log(`Total: R$ ${total.toFixed(2)}`);
-
 
